@@ -1,6 +1,5 @@
 # Paper selection: Ruben Martins (CMU)
 
-Checked: 2026-12-01. Depth: quick (Harsh, 1 Dec: at most 2 candidates, take the first that passes the gate, no survey). The professor did not name or offer a paper. The pre-screen at tracker/eligibility/ruben-martins-cmu.json was checked, not trusted: its first pick was tested first and failed the speed gate below.
 
 Gate used: CPU-only Apple laptop, free tools, pip or npm code, public data, primary experiment under 30 minutes on a CPU at a scale where the effect still shows, no compile-from-source toolchain, no wall-clock timing study. SAT work measures solved counts or conflicts with pip solvers (python-sat), not wall-clock time.
 
@@ -8,7 +7,7 @@ Gate used: CPU-only Apple laptop, free tools, pip or npm code, public data, prim
 
 - Venue and year: ICSE 2025.
 - Authors (his publication list): Aidan Z.H. Yang, Sophia Kolak, Vincent Hellendoorn, Ruben Martins, Claire Le Goues. Martins is 4 of 5. Per-author affiliations were not checked in the PDF because the paper failed the gate first.
-- Open access: https://arxiv.org/abs/2404.15236 (from the pre-screen; not opened in this stage).
+- Open access: https://arxiv.org/abs/2404.15236 (from the preliminary review; not opened in this stage).
 - Code: https://github.com/squaresLab/entropy-apr-replication, LICENSE read: MIT, Copyright (c) 2024 squaresLab.
 - Data: Defects4J checkouts plus TBar, Shibboleth and Panther patch sets. Patch set licenses not checked.
 - Feasibility gate: FAIL.
