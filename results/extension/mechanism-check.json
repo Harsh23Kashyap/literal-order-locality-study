@@ -1,0 +1,25 @@
+{
+ "computed_by": "scripts/analyze.py spearman over results/extension/runs.jsonl, run after the sealed analysis",
+ "per_formula": {
+  "aes-key-recovery-AES2-70-62-sat.knf": {
+   "n": 13,
+   "rho_f_locality": 0.9777750027710649,
+   "passes": true
+  },
+  "aes-key-recovery-AES2-70-62-unsat.knf": {
+   "n": 13,
+   "rho_f_locality": 0.9777750027710649,
+   "passes": true
+  },
+  "drmx-cryptogen-wolfram72_1-sat.knf": {
+   "n": 13,
+   "rho_f_locality": 0.9777750027710649,
+   "passes": true
+  },
+  "drmx-cryptogen-wolfram72_1-unsat.knf": {
+   "n": 13,
+   "rho_f_locality": 0.9777750027710649,
+   "passes": true
+  }
+ }
+}

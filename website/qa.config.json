@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-027-bench"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "choose drmx unsatisfiable", "actions": [{"select": ["#formula", "drmx-cryptogen-wolfram72_1-unsat.knf"]}], "expect": [{"text": ["#outcome", "hit the 50,000 budget"]}, {"count": ["#runs button.run", 15]}]},
+    {"name": "back to aes unsatisfiable shows the finish", "actions": [{"select": ["#formula", "aes-key-recovery-AES2-70-62-unsat.knf"]}], "expect": [{"text": ["#outcome", "UNSAT at 41,519 conflicts"]}]},
+    {"name": "compare with Natural", "actions": [{"select": ["#compare", "natural|0|0"]}], "expect": [{"text": ["#compare-table", "Natural"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 6
+}

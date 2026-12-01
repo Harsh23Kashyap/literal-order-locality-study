@@ -1,0 +1,6 @@
+# Protocol identifiers from PROTOCOL.md, not measured values: the scramble fraction grid and seed ids.
+0.05
+0.2
+1.0
+11
+13

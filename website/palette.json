@@ -1,0 +1,100 @@
+{
+ "pairs": [
+  {
+   "name": "ink on paper",
+   "fg": "#23282b",
+   "bg": "#f4f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "ink on sheet",
+   "fg": "#23282b",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "muted on paper",
+   "fg": "#50585c",
+   "bg": "#f4f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "muted on sheet",
+   "fg": "#50585c",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "accent mark on paper",
+   "fg": "#079183",
+   "bg": "#f4f5f1",
+   "kind": "ui"
+  },
+  {
+   "name": "accent mark on sheet",
+   "fg": "#079183",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "wall on sheet",
+   "fg": "#23282b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "rule on sheet",
+   "fg": "#6b7377",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "button text on ink",
+   "fg": "#ffffff",
+   "bg": "#23282b",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on paper",
+   "fg": "#e6e9e6",
+   "bg": "#16191a",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on sheet",
+   "fg": "#e6e9e6",
+   "bg": "#1f2426",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on sheet",
+   "fg": "#a9b1b0",
+   "bg": "#1f2426",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on paper",
+   "fg": "#a9b1b0",
+   "bg": "#16191a",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on sheet",
+   "fg": "#2cc4b0",
+   "bg": "#1f2426",
+   "kind": "ui"
+  },
+  {
+   "name": "dark rule on sheet",
+   "fg": "#8c9696",
+   "bg": "#1f2426",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button text",
+   "fg": "#16191a",
+   "bg": "#e6e9e6",
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/runs.jsonl": "56e40e5a5384d9349cc65fe34929362d6b49728cc9f58ef862e459cfcb99c1e4",
+  "results/extension/progress.jsonl": "6d460a7afb6a895e621f2aa33352561782d970c8faf7f4f9c92d0e4c740a8597",
+  "results/extension/analysis.json": "5fff56a1cffcf21bbc29ccbac8aa552f123a657583d079d72cae09e870542e33",
+  "results/extension/mechanism-check.json": "8088f09629e99663fcbeeb38518fd8410bc8868e30d6b5cdf025c05121181616",
+  "results/extension-run.json": "08400c655ce9f1382218a0914c477cf922b54f01d7aaa8bb6dfd8b6ee634ff3e",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.natural.0.0.0.json.gz": "3741b0c1a378a5a9429a7fd326e004dc0dfa901c984e92b02225636ae0611b78",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity.0.0.0.json.gz": "72541a74233392fd3575c4264d47881fa8bbeb0d6f802ee960f34a1838ad92ad",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_reversed.0.0.0.json.gz": "9db22b3cc00d54da1b28075fda61643bdee0e0c059fd6676731f137d53b41694",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.05.11.json.gz": "f831d06efc15d7ca289bd7f345dc5f7322f4a1e6471dd389eeffd2ea2cb4dfdd",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.05.12.json.gz": "cda078b09384d7c1d778c154887e9026b1cded548ed8f2d6c7a25699728d3aeb",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.05.13.json.gz": "69118d20fe6c1a20409cdbf7a07462e286c53cb8be193cc74f26d995156efcfc",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.2.11.json.gz": "512acc4469200bc155870622c58ab929ddb65842bfb631d0365c38a941865e35",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.2.12.json.gz": "be28aa05a28a2b793b885224dff43e0713828d82568839bb388406c64fe09b18",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.2.13.json.gz": "c33fc6e67224b821f24c487b52e7d222cd1e7308f270907e8bacd2d0a781b25d",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.5.11.json.gz": "b0b743443fcfad7f5f01eeaf2e08ba9d7d3694fd23143aedc9ecc42b218aad2b",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.5.12.json.gz": "363f1c16eb961ea0c49c19bb67ce4e8c3070ff73b125f48130a31366211909a3",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.0.5.13.json.gz": "ae3d8442db6fb5153735c409583c8c112b684fc84919a18c9ea76e672442cbef",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.1.0.11.json.gz": "a0bb8012575212d96117421d6832744679bb9671a4188fe930f7ab33a431298c",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.1.0.12.json.gz": "03e021ea56f071931f8abed20e9a1e7a97f395d9a0b3444782e662051edba640",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-sat.proximity_scrambled.1.0.13.json.gz": "f3e28783811aae239bf366b2388a5d0f1eaa2219e706340281c637c0f94b9db5",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.natural.0.0.0.json.gz": "c710086f2740aaf1174831045d9ad1761b981db855506f6062e53c983bf80a9d",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity.0.0.0.json.gz": "29da6481cf8a1d75c70607b65a668beb170abaeb79d2398aca1fbeff67a04c02",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_reversed.0.0.0.json.gz": "d8a7c194e758648a6ff2d8b2516c6e0bd23c144069f39e560ad23b2818670d24",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.05.11.json.gz": "4dbf98aa696550044b6858abf1344d4adc9ace36c64a3a76b0666ab6b1f00b5d",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.05.12.json.gz": "5fc4c0cb116eff4d51f670d26eb02bdab5a2e537b44f356ff2dabec1bdfa2796",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.05.13.json.gz": "da5302cb03202dad51f2552f8c7111d9bd6462a29360aec2b33f4f1f792d481a",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.2.11.json.gz": "c717d25cd10ddfcbe4c0cba3fb702f008a78900a395b0fcfbbebb4650f112f2e",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.2.12.json.gz": "4c8b627a4424a8be51e7121b83261ee963493e00c9527d089dd3b5b6525aabbf",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.2.13.json.gz": "c129113d7b69a12aa07d67963eb385f6c42f65a04d9f5e3bf911b6e47c7d6e28",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.5.11.json.gz": "0f4d12be600e6d2d72e531d156f90e087d40d3730cb16b3d9e1c7c38efd226a9",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.5.12.json.gz": "7467cf274e0d0ae2dee580cb4163607c5d0f32de80d31686e1b73838813fdde1",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.0.5.13.json.gz": "707a9528bb878b41d4f81531ceb85a9b4761df93eee2d81db3125d3ec424eb27",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.1.0.11.json.gz": "4f68b7f13ca86b6eafca12cbf9789fc72f17eb94c4ea712d6cc2722dc37ff609",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.1.0.12.json.gz": "1dcb0cf34beff2e4c9c17f37bfd681dbc99c16c3ca454b6d18ba059882198a9c",
+  "results/extension/receipts/aes-key-recovery-AES2-70-62-unsat.proximity_scrambled.1.0.13.json.gz": "b992da1921cf6606aaa79fb065a2a8d7a30be63fca9ed6c669d43f065ecfbd1a",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.natural.0.0.0.json.gz": "97c15768a892b0261f23ce0dc3b1e987c7485a992cca36bd63b2f5620fef1750",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity.0.0.0.json.gz": "ca4d1883366b623d97db112b3c10f2881e82e1142b4ec7e1247ff01ccfc5d27a",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_reversed.0.0.0.json.gz": "517a49eeb9e01475e1b00860acbce056d037fd52793afc93ba929a0a09c9f090",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.05.11.json.gz": "51bbe74363acb5ebd62dd847e87b0c381f7d3ab7592778a5d9837aaccd90288b",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.05.12.json.gz": "d9266561df586418a7fe9240ab0b16bf5aae678fb662d4b465395f95a3479f05",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.05.13.json.gz": "1df5b71f80508119944c1ebdb2dfc8f0ec05b95e097e18c6f98df48181606cf4",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.2.11.json.gz": "e807e53d5d9d3bd86f4a638ec2dfdcf11cbd0267d9be5d0fcd7ac9316ef270d5",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.2.12.json.gz": "67adf079cf9277d4ba2b38810a9dac328ee930339fa9c7a2abbdaf625f06724d",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.2.13.json.gz": "2b9f24add5eddbe9d3e30bffea1df5ed813a3405cce08a3697c604e871dccd10",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.5.11.json.gz": "d2ac0162d6affc2cd50d56be888d7d10ee1a66205be0431dccd3a7b03e41aacd",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.5.12.json.gz": "f716b16ef2d8c126ec1bad232feffc3fe566ee0a8fd597b8f33845f4a475a6ed",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.0.5.13.json.gz": "7a79dd3f2e417f9bab2f22e88a75973bce1ecf29578cf8862dd685e09d1d9f89",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.1.0.11.json.gz": "09c0d9e5769184dd03d41b92bc6021f5195450f5adf2410f036116799f8c76ef",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.1.0.12.json.gz": "b8e1d35460e08a75a30f1007d0be0b59a51eebe56270fffe80f158b4ac54b70e",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-sat.proximity_scrambled.1.0.13.json.gz": "561f69d5bf2f3ce9e1c1636fb76df53a57cadd5e9f61505b33443a06e1a41c36",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.natural.0.0.0.json.gz": "300752c813f35e14a3a1d66800e076d3ca43391d70db902a228f47ade8942289",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity.0.0.0.json.gz": "694f131ec6d8e209f94f7a4a707bd24052892029cb652d861a3cd9408c2a5b1d",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_reversed.0.0.0.json.gz": "9b2d93d201b930a8b25ae06de5dd2f99501a5c8299aedd8e18857b3cb82e5923",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.05.11.json.gz": "2853f1b453ed0f720f34be0dbe36e488e986e9c1e6b4d5752b0fb6592d8ccd2f",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.05.12.json.gz": "af83548182f297877a7deacbab3d2255813603b09f3e394158aae5282c5a407d",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.05.13.json.gz": "66085c7e0d84bd24f90bc9a3fee70038b40cea0ddc741338897a56bbebddbae3",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.2.11.json.gz": "81b1484b17ba89fe70f67b7f0b28611cf83ed8bbfb1222501c8191d5a8b9b9b5",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.2.12.json.gz": "148dde5c0faef098264877260c88fddce4e7a629afd67da30d0491ae03712072",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.2.13.json.gz": "ba0c52832a16c41c1a0d3e1709624990eb6aa9ab75240390a9ae09e03da747ae",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.5.11.json.gz": "6d4ec9ae98ce9af8298fe21593c5454a8c49e4d47f3c88328b40990c6f29ed0d",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.5.12.json.gz": "9cbbb88d31cdca923c7496365191214b5a13efedbe0235abfad27a2432f49fcc",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.0.5.13.json.gz": "9ae2c7a602821c312781ebc8aa238f4310b4cab038982c6fed0be8ae086255cc",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.1.0.11.json.gz": "a6f4510bb183acc5c10e50cfcce476b80fa19a412840e71970540a15e2c0f37e",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.1.0.12.json.gz": "158ecad98e69485d8dc458e2869b5b6b128cece43251bd852f45f5ddf431cb8d",
+  "results/extension/receipts/drmx-cryptogen-wolfram72_1-unsat.proximity_scrambled.1.0.13.json.gz": "b9683c3749d5e365892c7c1616e1cc095e8bbf3a01c7c06a785a3735ee7357bc"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count is 60 (4 formulas x 15 runs)",
+   "ok": true,
+   "detail": "60 rows"
+  },
+  {
+   "name": "row membership equals the protocol plan",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "row order equals the plan and progress.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no duplicate runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every row has budget 50,000 and no error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "status values are SAT, UNSAT or UNKNOWN",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a finished run stays within budget; an UNKNOWN run reaches it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one receipt per row",
+   "ok": true,
+   "detail": "60 receipts"
+  },
+  {
+   "name": "every row equals its receipt stdout, command line and input hash",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "cohort KNF files match FEASIBILITY.md hashes",
+   "ok": true,
+   "detail": "bad: []"
+  },
+  {
+   "name": "aes and drmx pairs have the expected n_vars per formula across arms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-sat.knf: rho matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-sat.knf: one-sided p within 0.02",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-sat.knf: n, resolved, supports match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-sat.knf: secondary arms status and conflicts match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-sat.knf: mechanism rho matches to 1e-12 and passes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-unsat.knf: rho matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "ours -0.15781069215799978 vs -0.15781069215799978"
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-unsat.knf: one-sided p within 0.02",
+   "ok": true,
+   "detail": "ours 0.7684231576842315 vs 0.7684231576842315"
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-unsat.knf: n, resolved, supports match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-unsat.knf: secondary arms status and conflicts match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aes-key-recovery-AES2-70-62-unsat.knf: mechanism rho matches to 1e-12 and passes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-sat.knf: rho matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-sat.knf: one-sided p within 0.02",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-sat.knf: n, resolved, supports match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-sat.knf: secondary arms status and conflicts match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-sat.knf: mechanism rho matches to 1e-12 and passes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-unsat.knf: rho matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-unsat.knf: one-sided p within 0.02",
+   "ok": true,
+   "detail": "ours None vs None"
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-unsat.knf: n, resolved, supports match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-unsat.knf: secondary arms status and conflicts match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drmx-cryptogen-wolfram72_1-unsat.knf: mechanism rho matches to 1e-12 and passes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "resolved, supporting and verdict match analysis.json",
+   "ok": true,
+   "detail": "1 resolved, 0 supporting, inconclusive"
+  },
+  {
+   "name": "extension-run.json counts match: verdict, resolved of 4, supporting, 60 receipts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported 59 of 60 runs hit the budget; the one finish is aes UNSAT f 0.5 seed 12 at 41,519",
+   "ok": true,
+   "detail": "59 capped"
+  },
+  {
+   "name": "reported rho -0.158 and p 0.768 on aes UNSAT (3 decimals)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two rows",
+   "rejected": true
+  },
+  {
+   "name": "change the finished run's conflicts",
+   "rejected": true
+  },
+  {
+   "name": "swap one row to a development-slice formula",
+   "rejected": true
+  },
+  {
+   "name": "flip the finished run's UNSAT label to SAT",
+   "rejected": true
+  },
+  {
+   "name": "drop one row",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "aes-key-recovery-AES2-70-62-sat.knf": {
+    "rho": null,
+    "p_one_sided": null,
+    "resolved": false,
+    "supports": false
+   },
+   "aes-key-recovery-AES2-70-62-unsat.knf": {
+    "rho": -0.15781069215799978,
+    "p_one_sided": 0.7684231576842315,
+    "resolved": true,
+    "supports": false
+   },
+   "drmx-cryptogen-wolfram72_1-sat.knf": {
+    "rho": null,
+    "p_one_sided": null,
+    "resolved": false,
+    "supports": false
+   },
+   "drmx-cryptogen-wolfram72_1-unsat.knf": {
+    "rho": null,
+    "p_one_sided": null,
+    "resolved": false,
+    "supports": false
+   }
+  },
+  "resolved": 1,
+  "supporting": 0,
+  "verdict": "inconclusive",
+  "mechanism_rho": {
+   "aes-key-recovery-AES2-70-62-sat.knf": 0.9777750027710649,
+   "aes-key-recovery-AES2-70-62-unsat.knf": 0.9777750027710649,
+   "drmx-cryptogen-wolfram72_1-sat.knf": 0.9777750027710649,
+   "drmx-cryptogen-wolfram72_1-unsat.knf": 0.9777750027710649
+  }
+ },
+ "not_covered": [
+  "CaDiCaL behaviour itself (receipts are trusted as the raw output)",
+  "permutation p is matched to 0.02, not exactly, because the random stream differs"
+ ]
+}

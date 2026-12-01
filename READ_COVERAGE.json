@@ -1,0 +1,100 @@
+{
+ "paper": {
+  "title": "The Impact of Literal Sorting on Cardinality Constraint Encodings",
+  "version": "AAAI-25 camera ready, DOI 10.1609/aaai.v39i11.33232",
+  "url": "https://www.cs.cmu.edu/~mheule/publications/AAAI25-sorting.pdf",
+  "pdf_sha256": "891e20b63a08880384a42709615dfddb0509bd79ea0126162d40ec39aaedd65a"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "Introduction (with Example 1 and Figure 1)",
+  "Background (Example 2, Figures 2 to 4)",
+  "Literal Sorting Methods (Natural, Random, Occurrence and Proximity Orderings, Example 4)",
+  "Graph-based Ordering (Example 5)",
+  "Experimental Evaluation",
+  "MaxSAT Competition Benchmarks (Figure 5, Tables 1 and 2, Figure 6)",
+  "Clause Coverage (Figure 7)",
+  "Related Works",
+  "Conclusion"
+ ],
+ "pages_total": 9,
+ "pages_read": 7,
+ "pages_skimmed": 2,
+ "pages_skimmed_list": [
+  "8 (references)",
+  "9 (references)"
+ ],
+ "figures_total": 9,
+ "figures_inspected": [
+  "Figure 5 (page 5, image)",
+  "Table 1 (page 6, image)",
+  "Table 2 (page 6, image)",
+  "Figure 6 (page 6, image)",
+  "Figure 7 (page 7, image)",
+  "Figure 1 (page 2, text only)",
+  "Figure 2 (page 3, text only)",
+  "Figure 3 (page 3, text only)",
+  "Figure 4 (page 3, text only)"
+ ],
+ "code": {
+  "repo": "https://github.com/jreeves3/LiteralSorting",
+  "commit": "391b51c18f95b57ba7198ea079472adeb90e9a0b",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 106
+   },
+   {
+    "path": "LICENSE",
+    "lines": 21
+   },
+   {
+    "path": "build.sh",
+    "lines": 9
+   },
+   {
+    "path": "data/README.md",
+    "lines": 20
+   },
+   {
+    "path": "tools/proximity/main.cpp",
+    "lines": 82
+   },
+   {
+    "path": "tools/order_and_encode.py",
+    "lines": 149
+   },
+   {
+    "path": "tools/proximity/main.hpp",
+    "lines": 60
+   }
+  ],
+  "files_read_note": "lines = lines actually read. order_and_encode.py (516 lines) read in part: sort_literals 56-65, write_cnf 221-260, generate_cnf 312-410. main.hpp (282 lines) read from get_proximity at line 164 for 60 lines."
+ },
+ "excluded": [
+  {
+   "path": "tools/AMO_detection/",
+   "reason": "PAMO needs a BDD library build; out of scope for a pip-only reproduction"
+  },
+  {
+   "path": "tools/VIG_ordering.py",
+   "reason": "Graph ordering not reproduced (Louvain run up to 50 times, 300 s timeout)"
+  },
+  {
+   "path": "maxSAT_to_KNF/",
+   "reason": "C++ converter for the full MaxSAT set; the shipped KNF files are used instead"
+  },
+  {
+   "path": "data/process_data_paper.py",
+   "reason": "plot and table script, not read in this stage"
+  }
+ ],
+ "open_questions": [
+  "Do conflict counts under a fixed budget show the same Proximity over Natural gain that the paper reports in PAR-2 runtime?",
+  "Does python-sat's bundled CaDiCaL version behave close enough to the CaDiCaL the paper used? The paper does not give a CaDiCaL version.",
+  "Does a Python reimplementation of Proximity (no AMO) produce the same order as the C++ tool on the shipped formulas?",
+  "Table 2 text cites 'Table 5' for Proximity overhead, but the paper has only 2 tables; this looks like a typo for Figure 5."
+ ]
+}
