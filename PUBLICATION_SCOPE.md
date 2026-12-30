@@ -4,7 +4,9 @@ This repository publishes the supplied office-laptop proof package for literal-o
 
 Private correspondence, personal review files, original PDFs, source acquisitions and withheld receipts are excluded. Public path strings and optional development credits were cleaned. The original ZIP is retained privately unchanged. Existing scientific seals/manifests describe that original package and may refer to excluded receipts or pre-sanitized documentation; they are not a checksum certification of this public derivative. PUBLICATION_MANIFEST.json describes the actual published files.
 
-The website is the supplied website/dist build, with URL attributes made absolute under its GitHub Pages path so the custom 404 can load assets. Numerical results and case data are unchanged. The full supplied research limitations and inconclusive/negative results remain visible.
+The website is built from the public package under its GitHub Pages path. URL attributes are absolute so the custom 404 can load assets. Numerical results and case data are unchanged. The research limitations and inconclusive result remain visible.
+
+The public package omits the local run-summary file and solver receipts. The website build checks the hashes of the included run rows and analysis files, confirms the expected 60-row split of 59 budget hits and one finish, and records the withheld inputs. It does not repeat receipt-level validation.
 
 ## Presentation review, 1 December 2026
 

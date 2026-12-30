@@ -11,6 +11,7 @@
     const row = document.createElement('p');
     row.className = 'mobile-case-access';
     const link = document.createElement('a');
+    link.className = 'action';
     link.href = caseHref;
     link.textContent = caseLabel;
     link.addEventListener('click', event => {

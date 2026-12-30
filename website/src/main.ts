@@ -71,11 +71,11 @@ function render(data: StudyData): void {
       <p class="byline">An independent study of a paper by Reeves, Filipe, Hsu, Martins and Heule</p>
       <h1>Does the order of literals inside a cardinality constraint change how hard the SAT solver works?</h1>
       <h2 class="small-head">What the paper showed, on its own benchmark set</h2>
-      <p>The paper sorts the literals of a cardinality constraint before encoding it. The sort changes what the encoding's helper variables mean but not how many clauses there are. On MaxSAT Evaluation formulas turned into satisfiable and unsatisfiable pairs, structure-aware orders such as Proximity let CaDiCaL solve more formulas than the natural variable order, on every encoding type the authors tested.</p>
+      <p>The paper sorts the literals in each cardinality constraint before encoding it. This changes what the helper variables count, but not the number of clauses. In the authors' MaxSAT Evaluation benchmark, structure-aware orders such as Proximity let CaDiCaL solve more formulas than the natural variable order across every encoding they tested.</p>
       <h2 class="small-head">What our extension found, on four held-out formulas at a ${budget} conflict budget</h2>
       <p class="finding">${claim(data, "C1")}</p>
-      <p><span class="label">Control in the same run.</span> ${claim(data, "C4")}</p>
-      <p><a class="action" href="#bench">Open the formula bench</a></p>
+      <p><span class="label">Controls.</span> ${claim(data, "C4")}</p>
+      <p class="bench-action"><a class="action" href="#bench">Open the formula bench</a></p>
     </div>
     <figure class="saved sheet">
       <figcaption><span class="label">Saved example: the one finish</span></figcaption>
@@ -91,9 +91,9 @@ function render(data: StudyData): void {
       <h3>What it set out to do</h3>
       <p>Test whether the order of the literals inside an at-least-k or at-most-k constraint changes how many formulas a CDCL solver finishes, when every other part of the pipeline stays fixed.</p>
       <h3>Its method in plain terms</h3>
-      <p>Proximity walks the formula. It starts from the variable that occurs most often, gives credit to every variable that shares a clause with one already placed, and places the highest scorer next. Variables that appear together in clauses end up next to each other in the order. The paper compares this with the natural variable order, an occurrence count order and random orders, encodes each with PySAT and solves with CaDiCaL.</p>
+      <p>Proximity starts with the most frequent variable. It then favors variables that share clauses with variables already placed, keeping related literals close in the order. The paper compares this order with the natural order, an occurrence-count order and random orders. Each is encoded with PySAT and solved with CaDiCaL.</p>
       <h3>What it reported</h3>
-      <p>Proximity and its variants solved more formulas than the natural order on every encoding type tested, and picking a good order often mattered more than picking the encoding. The authors explain the gain with clause coverage: neighbours in the order share clauses, so the encoding's lower counting nodes count related literals.</p>
+      <p>Proximity and its variants solved more formulas than the natural order on every encoding type tested, and picking a good order often mattered more than picking the encoding. The authors attribute the gain to clause coverage. Nearby literals share clauses, so lower nodes in the encoding count related variables.</p>
     </article>
     <article class="half sheet">
       <h2>Our reproduction, on two development formulas at a 200,000 conflict budget</h2>
@@ -103,7 +103,7 @@ function render(data: StudyData): void {
       <p class="limit">${claim(data, "C11")}</p>
       <h2>Our extension, on four held-out formulas at a ${budget} conflict budget</h2>
       <p>We asked whether the gain depends on keeping clause neighbours together. We randomly permuted a fraction f of the Proximity order and checked whether conflicts rise as f grows.</p>
-      <p class="finding">${claim(data, "C1")}</p>
+      <p>Only one formula resolved. On it, the trend across scramble fractions was negative and small.</p>
       <p>${claim(data, "C3")}</p>
       <p>${claim(data, "C5")}</p>
       <p class="limit">${claim(data, "C10")}</p>
@@ -115,7 +115,7 @@ function render(data: StudyData): void {
 
   <section id="bench" class="bench" aria-labelledby="bench-title">
     <h2 id="bench-title">Formula bench: the extension runs at a ${budget} conflict budget</h2>
-    <p class="muted">Pick a formula, select a run to read its evidence, pick a second run to compare, then export the pair as a case note that tools/check_export.py checks against this page's data.</p>
+    <p class="muted">Choose a formula and a run to inspect. Select another run for comparison, then export both as a case note checked against this page's data.</p>
     <div class="bench-controls">
       <label for="formula">Formula</label>
       <select id="formula">${formulas.map((k) => `<option value="${esc(k)}">${esc(formulaName(k))}</option>`).join("")}</select>
@@ -154,6 +154,7 @@ function render(data: StudyData): void {
     <details><summary>Evidence labels</summary>
       <ul>${data.claims.map((c) => `<li><span class="mono">${esc(c.id)}</span> ${esc(c.text)}</li>`).join("")}</ul>
       <p>Labels per claim are in claims.json: actual local execution, separately implemented local validation, clean rerun (for the rerun subset only) and unrun.</p>
+      <p>The public package omits the run summary and solver receipts. This page checks its 60 displayed rows against the included analysis files, but it does not repeat the receipt-level validation.</p>
     </details>
     <details><summary>Not run</summary>
       <p>${claim(data, "C12")}</p>

@@ -42,6 +42,8 @@ The scripts read formulas from a local clone of the LiteralSorting repository at
 
 ## Site
 
+Live site: https://harsh23kashyap.github.io/literal-order-locality-study/
+
 ```
 cd website
 npm ci
@@ -68,4 +70,4 @@ Each claim in CLAIMS.md and claims.json carries one label: actual local executio
 
 Our code is MIT (LICENSE). Formulas and reference code are from jreeves3/LiteralSorting (MIT). Dependencies and their licenses are in DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md.
 
-This study was done with AI assistance and checked by hand. It is not affiliated with, reviewed or endorsed by the paper's authors or their institutions.
+The study is independent and is not affiliated with, reviewed or endorsed by the paper's authors or their institutions.
